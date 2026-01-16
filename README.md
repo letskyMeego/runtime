@@ -1,9 +1,9 @@
 # Установка зависимостей Python
-python -m pip install -U pip
-python -m pip install torch onnx numpy
+- python -m pip install -U pip
+- python -m pip install torch onnx numpy
 # Экспорт и упаковка модели
-python export_mlp_onnx.py
-python pack_onnx_to_mpk.py
+- python export_mlp_onnx.py
+- python pack_onnx_to_mpk.py
 # Компиляция Runtime
 gcc -std=c89 -O2 mini_rt.c -lm -o mini_rt
 # Запуск инференса
